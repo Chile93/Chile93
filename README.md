@@ -33,9 +33,9 @@ Data and AI engineer with **3+ years of industry experience** building productio
 | [Water Quality Pipeline — Azure Medallion](https://github.com/Chile93/Water-Quality-Data-Pipeline-using-Azure-Medallion-Architecture) | ADF · Databricks · ADLS · Delta Lake · Power BI | Bronze→Silver→Gold Medallion Architecture on Azure |
 | [Olympic Analytics — Azure E2E](https://github.com/Chile93/Olympic-Data-Analytics-Azure-End-To-End-Data-Engineering-Project.git) | Azure Data Factory · Synapse · Databricks · Power BI | End-to-end Azure data engineering pipeline |
 | [Kafka Stock Market Pipeline](https://github.com/Chile93/Kafka-Stock-Market-Data-Enginnering-Project) | Kafka · AWS · S3 · Glue · Athena · EC2 | Real-time stock data streaming with Apache Kafka |
-| [YouTube Analytics AWS Pipeline](https://github.com/Chile93/YouTube-Data-Engineering-Project-using-AWS) | Glue · S3 · Athena · Lambda · Redshift | Serverless AWS data pipeline for analytics |
-| [Spotify Airflow Pipeline](https://github.com/Chile93/spotify-data-pipeline-using-Python-and-Apache-Airflow) | Airflow · Python · AWS · S3 | Automated Spotify ETL with Apache Airflow |
-| [PySpark + Hive + Cassandra](https://github.com/Chile93/Real-Time-Data-Streaming-and-Processing) | PySpark · Hive · Cassandra | ETL pipeline across distributed data stores |
+| [YouTube Analytics AWS Pipeline](https://github.com/Chile93/AWS-Data-Pipeline-for-YouTube-Analytics.git) | Glue · S3 · Athena · Lambda · Redshift | Serverless AWS data pipeline for analytics |
+| [Spotify Airflow Pipeline](https://github.com/Chile93/Spotify-Airflow-Data-Pipeline.git) | Airflow · Python · AWS · S3 | Automated Spotify ETL with Apache Airflow |
+| [PySpark + Hive + Cassandra](https://github.com/Chile93/PySpark-Project-Build-a-Data-Pipeline-using-Hive-and-Cassandra.git) | PySpark · Hive · Cassandra | ETL pipeline across distributed data stores |
 
 ### 📊 Machine Learning & Data Science
 
