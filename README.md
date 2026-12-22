@@ -42,8 +42,8 @@ Data and AI engineer with **3+ years of industry experience** building productio
 | Project | Stack | Highlight |
 |---------|-------|-----------|
 | [Phishing Email Detection — NLP](https://github.com/Chile93/Phishing-Email-Detection) | DistilBERT · TensorFlow · Hugging Face · Scikit-learn | **98.5% accuracy** — 15% above SVM/LSTM baselines |
-| [Financial Sentiment Analysis](https://github.com/Chile93/Financial-News-Sentiment-Analysis-and-Stock-Market-Forecasting) | NLTK · ARIMA · GARCH · Python | MSc Dissertation: NLP-driven market forecasting |
-| [Image Classifier — Deep Learning](https://github.com/Chile93/Image-Classification-using-Deep-Learning) | PyTorch · ResNet · VGG · Transfer Learning | 102-class flower classifier (Udacity Nanodegree) |
+| [Financial Sentiment Analysis](https://github.com/Chile93/Financial-Sentiment-Analysis.git) | NLTK · ARIMA · GARCH · Python | MSc Dissertation: NLP-driven market forecasting |
+| [Image Classifier — Deep Learning](https://github.com/Chile93/Developing-an-ImageClassifier.git) | PyTorch · ResNet · VGG · Transfer Learning | 102-class flower classifier (Udacity Nanodegree) |
 | [Medical Insurance Cost Predictor](https://github.com/Chile93/Machine-Learning-with-Python) | Scikit-learn · Linear Regression · Python | End-to-end ML pipeline with feature engineering |
 | [Data Science Notebooks](https://github.com/Chile93/Data-Analysis-Projects) | Pandas · Seaborn · Matplotlib · Scikit-learn | Exploratory analysis & ML across multiple domains |
 
@@ -60,10 +60,10 @@ Data and AI engineer with **3+ years of industry experience** building productio
 | Project | Pillar | Highlight |
 |---------|--------|-----------|
 | [Highly Available Architecture](https://github.com/Chile93/Highly-Available-Architecture-on-AWS-Reliability-Pillar-) | Reliability | Multi-AZ deployment with Auto Scaling & RDS failover |
-| [Cost-Optimised Architecture](https://github.com/Chile93/Cost-Optimised-Architecture-on-AWS) | Cost Optimisation | Reserved instances, Spot, S3 lifecycle policies |
-| [Serverless Security Architecture](https://github.com/Chile93/Serverless-Security-Architecture-on-AWS) | Security | IAM least-privilege, WAF, Secrets Manager, GuardDuty |
-| [High-Performance Architecture](https://github.com/Chile93/High-Performance-Architecture-on-AWS) | Performance Efficiency | CloudFront, ElastiCache, RDS Read Replicas |
-| [Operational Excellence Architecture](https://github.com/Chile93/Operational-Excellence-Architecture-on-AWS) | Operational Excellence | CloudWatch, X-Ray, Systems Manager, CI/CD |
+| [Cost-Optimised Architecture](https://github.com/Chile93/Automated-Cost-Governance-on-AWS-Cost-Optimization-Pillar-.git) | Cost Optimisation | Reserved instances, Spot, S3 lifecycle policies |
+| [Serverless Security Architecture](https://github.com/Chile93/Serverless-Inventory-Management-on-AWS-Performance-Efficiency-Pillar-.git) | Security | IAM least-privilege, WAF, Secrets Manager, GuardDuty |
+| [High-Performance Architecture](https://github.com/Chile93/Highly-Available-Architecture-on-AWS-Reliability-Pillar-.git) | Performance Efficiency | CloudFront, ElastiCache, RDS Read Replicas |
+| [Operational Excellence Architecture](https://github.com/Chile93/Real-Time-AWS-Operations-from-Slack-Operational-Excellence-Pillar-.git) | Operational Excellence | CloudWatch, X-Ray, Systems Manager, CI/CD |
 
 ---
 
